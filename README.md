@@ -15,7 +15,9 @@ I build practical software for problems I encounter in my own work, with an emph
 
 ## Technical interests
 
-Linux · Rust · TypeScript · Swift · Emacs Lisp · Distributed systems · Self-hosted infrastructure · Software architecture · AI-assisted software engineering
+I'm particularly interested in Linux, software architecture, distributed systems and the relationship between applications and their underlying data.
+
+Much of my work revolves around interoperability, open file formats and self-hosted infrastructure. I'm also interested in how AI changes the economics and practice of software development.
 
 ## Development philosophy
 
