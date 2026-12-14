@@ -1,14 +1,28 @@
-# Hi, I'm Jovlang
+# Johannes Langøy
 
-I build tools for Emacs and plain-text workflows. I also write C, sometimes to get a little Clojure out of it.
+Independent software developer and musician based in Norway.
 
-## One set of Org files, two agendas
+I build practical software for problems I encounter in my own work, with an emphasis on interoperability, open formats, reliability and user control.
 
-- [Mediant](https://github.com/Jovlang/Mediant) gives you a focused view of your schedule from plain-text Org files.
-- [org-better-agenda](https://github.com/Jovlang/org-better-agenda) groups tasks inside Emacs by what you must do, what can wait, and what you're waiting on.
+## Selected projects
 
-## Shortcuts and side projects
+- **[Trutina](https://github.com/Jovlang/Trutina)** — Application-centric Linux system monitor written in Rust, with proportional memory accounting and historical resource analysis.
+- **[Mediant](https://github.com/Jovlang/Mediant)** — Self-hosted, mobile-friendly agenda with Org Mode interoperability and source-preserving editing.
+- **[BetterSync](https://github.com/Jovlang/BetterSync)** — End-to-end encrypted Obsidian synchronisation using CouchDB.
+- **[Partitura](https://github.com/Jovlang/Partitura)** — Vault-native sheet music reader and annotation tools for Obsidian.
+- **[Scalitura](https://apps.apple.com/no/app/scalitura/id6778055036)** — A native iOS application for musicians, published on the App Store.
+- **[org-better-agenda](https://github.com/Jovlang/org-better-agenda)** — Multilingual Emacs agenda with GTD-inspired task organisation.
 
-- [temme-mode](https://github.com/Jovlang/temme-mode) expands abbreviations into HTML in Emacs. Type `ul>li.item$*3` and press `C-c ,` to get a list with three numbered CSS classes.
-- [CrushLisp](https://github.com/Jovlang/CrushLisp) implements a subset of Clojure in C.
-- [playlist-to-audiobook](https://github.com/Jovlang/playlist-to-audiobook) turns a YouTube playlist into an M4B audiobook with chapters and cover art.
+## Technical interests
+
+Linux · Rust · TypeScript · Swift · Emacs Lisp · Distributed systems · Self-hosted infrastructure · Software architecture · AI-assisted software engineering
+
+## Development philosophy
+
+Software should solve concrete problems without introducing unnecessary complexity.
+
+I use AI extensively throughout development, combining human-directed product design and architectural decisions with automated implementation, testing and code review.
+
+I value documented limitations, maintainable implementations and reliable behaviour over exhaustive feature lists.
+
+Open to software development opportunities.
